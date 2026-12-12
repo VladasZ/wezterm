@@ -8,6 +8,8 @@ description = "Cross platform pty interface"
 license = "MIT"
 documentation = "https://docs.rs/portable-pty"
 
+[lints]
+
 [dependencies]
 anyhow.workspace = true
 downcast-rs.workspace = true
